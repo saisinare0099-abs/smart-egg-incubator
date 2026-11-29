@@ -1569,8 +1569,582 @@ void loop() {
       </div>
     </section>
 
+<!-- =========================================================
+     9. ECONOMIC ANALYSIS, MARKET RESEARCH & CUSTOMER BENEFITS
+     ========================================================= -->
+<section id="economic-analysis" class="section section-light">
+  <div class="container">
+
+    <div class="section-header">
+      <span class="section-tag">09 · Business & Economic Feasibility</span>
+      <h2>Economic Analysis, Market Research & Customer Benefits</h2>
+      <p class="section-lead">
+        This section evaluates the estimated manufacturing cost, proposed
+        selling price, customer benefits, operating expenses, potential
+        savings and business opportunities of the Smart Egg Incubator.
+      </p>
+    </div>
+
+    <!-- IMPORTANT PROJECT STATUS NOTE -->
+    <div class="callout-warning-soft">
+      <strong>Prototype and Cost Assumptions:</strong>
+      This financial model is based on the proposed 20–30 egg product
+      configuration, manual egg turning and automatic humidity control.
+      The current project build log also contains earlier 6-egg trial
+      records and manual water-tray humidity management. Confirm the
+      final hardware configuration and update earlier project records
+      before presenting these features as tested.
+      All financial figures below are estimates, not actual sales or
+      measured production results.
+    </div>
+
+    <!-- PRODUCT SPECIFICATIONS -->
+    <div class="subsection-title-row">
+      <h3>9.1 Product Overview</h3>
+      <span class="badge badge-teal">Proposed Product Configuration</span>
+    </div>
+
+    <div class="spec-grid">
+      <article class="spec-card">
+        <span class="spec-label">Egg Capacity</span>
+        <p class="spec-value">20–30</p>
+        <p class="spec-desc">Eggs per batch (design target)</p>
+      </article>
+
+      <article class="spec-card">
+        <span class="spec-label">Egg Turning</span>
+        <p class="spec-value">Manual</p>
+        <p class="spec-desc">Regular manual turning required</p>
+      </article>
+
+      <article class="spec-card">
+        <span class="spec-label">Humidity</span>
+        <p class="spec-value">Automatic</p>
+        <p class="spec-desc">Subject to hardware verification</p>
+      </article>
+
+      <article class="spec-card">
+        <span class="spec-label">Controller</span>
+        <p class="spec-value">Arduino</p>
+        <p class="spec-desc">Nano-based control system</p>
+      </article>
+    </div>
+
+    <!-- MARKET RESEARCH -->
+    <div class="subsection-title-row">
+      <h3>9.2 Market Research and Competitor Analysis</h3>
+    </div>
+
+    <div class="grid-2">
+      <article class="card">
+        <h3>Existing Market Product</h3>
+        <p>
+          NKSP Enterprises, Maharashtra, lists a 24-egg incubator
+          at approximately ₹5,599 per unit. The listed product
+          includes an automatic egg-turning mechanism.
+        </p>
+        <div class="callout-note">
+          <strong>Market Reference Price:</strong> ₹5,599
+          <br>
+          <a href="https://www.ndealincubator.com/egg-incubators.html"
+             target="_blank" rel="noopener noreferrer">
+            View Competitor Product Listing
+          </a>
+        </div>
+      </article>
+
+      <article class="card">
+        <h3>Our Proposed Product</h3>
+        <p>
+          Our Smart Egg Incubator is designed for small-scale
+          poultry farmers who need an affordable local egg
+          incubation solution with digital monitoring and
+          automatic humidity control.
+        </p>
+        <div class="callout-note">
+          <strong>Proposed Introductory Selling Price:</strong>
+          ₹4,999 per unit.
+        </div>
+      </article>
+    </div>
+
+    <div class="callout-note">
+      The competitor listing is one market example, not a complete
+      market survey. The competitor includes automatic egg turning,
+      whereas our current design requires manual turning. Therefore,
+      product features, warranty, safety and performance must be
+      considered along with price.
+    </div>
+
+    <!-- MANUFACTURING COST -->
+    <div class="subsection-title-row">
+      <h3>9.3 Estimated Manufacturing Cost</h3>
+    </div>
+
+    <article class="card table-card">
+      <p class="table-hint">
+        Preliminary estimated budget for one proposed commercial unit.
+        Replace these values with actual supplier quotations and bills.
+      </p>
+
+      <div class="table-responsive">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Sr. No.</th>
+              <th>Component / Activity</th>
+              <th>Estimated Cost (₹)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>1</td><td>Insulated Incubator Box</td><td>550</td></tr>
+            <tr><td>2</td><td>Egg Tray and Mesh</td><td>150</td></tr>
+            <tr><td>3</td><td>Arduino Nano</td><td>189</td></tr>
+            <tr><td>4</td><td>DHT22 Sensor</td><td>129</td></tr>
+            <tr><td>5</td><td>16×2 I2C LCD</td><td>223</td></tr>
+            <tr><td>6</td><td>12V 100W PTC Heater</td><td>500</td></tr>
+            <tr><td>7</td><td>12V DC Fan</td><td>200</td></tr>
+            <tr><td>8</td><td>Humidity Control Hardware</td><td>400</td></tr>
+            <tr><td>9</td><td>12V 15A Power Supply</td><td>825</td></tr>
+            <tr><td>10</td><td>Buck Converter</td><td>80</td></tr>
+            <tr><td>11</td><td>Relay, Fuse, Wiring and Switches</td><td>300</td></tr>
+            <tr><td>12</td><td>Assembly Labour</td><td>250</td></tr>
+            <tr><td>13</td><td>Testing and Calibration</td><td>200</td></tr>
+            <tr><td>14</td><td>Packaging</td><td>120</td></tr>
+            <tr><td>15</td><td>Warranty and Overhead Provision</td><td>150</td></tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <th colspan="2">Total Estimated Manufacturing Cost</th>
+              <th>₹4,266</th>
+            </tr>
+          </tfoot>
+        </table>
+      </div>
+    </article>
+
+    <!-- SELLING PRICE AND PROFIT -->
+    <div class="subsection-title-row">
+      <h3>9.4 Selling Price and Profit Analysis</h3>
+    </div>
+
+    <div class="grid-2">
+      <article class="card">
+        <h3>Proposed Price Calculation</h3>
+        <div class="table-responsive">
+          <table class="data-table">
+            <tbody>
+              <tr><td>Manufacturing Cost</td><td>₹4,266</td></tr>
+              <tr><td>Proposed Selling Price</td><td>₹4,999</td></tr>
+              <tr><td>Gross Profit</td><td>₹733</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </article>
+
+      <article class="card">
+        <span class="spec-label">Estimated Gross Profit Margin</span>
+        <p class="spec-value">14.7%</p>
+        <p>
+          Gross Profit = Selling Price − Manufacturing Cost
+        </p>
+        <p>
+          Gross Profit Margin =
+          (733 ÷ 4,999) × 100 ≈ 14.7%
+        </p>
+      </article>
+    </div>
+
+    <div class="callout-warning-soft">
+      This is a preliminary gross profit estimate. Taxes, dealer
+      commission, marketing, distribution, returns and other
+      selling expenses are not included.
+    </div>
+
+    <!-- CUSTOMER BENEFITS -->
+    <div class="subsection-title-row">
+      <h3>9.5 Benefits for Poultry Farmers</h3>
+    </div>
+
+    <div class="grid-2">
+      <article class="card">
+        <h3>Benefits Before Purchasing</h3>
+        <ul class="check-list">
+          <li>Dependency on external hatcheries.</li>
+          <li>Possible transportation expenses.</li>
+          <li>External hatching service charges.</li>
+          <li>Less control over the hatching schedule.</li>
+          <li>Need to purchase ready-made chicks when
+              self-hatching is not available.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h3>Benefits After Purchasing</h3>
+        <ul class="check-list">
+          <li>Ability to hatch suitable fertile eggs locally.</li>
+          <li>Automatic temperature monitoring and control.</li>
+          <li>Automatic humidity control, once verified.</li>
+          <li>Reduced dependency on external hatcheries.</li>
+          <li>Better control over the incubation schedule.</li>
+          <li>Potential reduction in chick procurement costs.</li>
+        </ul>
+      </article>
+    </div>
+
+    <!-- COST COMPARISON -->
+    <div class="subsection-title-row">
+      <h3>9.6 Customer Cost Analysis Before and After Purchase</h3>
+    </div>
+
+    <article class="card table-card">
+      <h3>Illustrative Example: Production of 20 Chicks</h3>
+
+      <p>
+        Assume a farmer has access to 25 suitable fertilized eggs.
+        For this example, an 80% hatching rate is assumed.
+      </p>
+
+      <div class="table-responsive">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Parameter</th>
+              <th>Value</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Fertilized Eggs</td><td>25</td></tr>
+            <tr><td>Assumed Hatching Rate</td><td>80%</td></tr>
+            <tr><td>Expected Chicks</td><td>20</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Before Purchasing the Incubator</h3>
+      <div class="table-responsive">
+        <table class="data-table">
+          <tbody>
+            <tr>
+              <td>20 Ready-Made Chicks</td>
+              <td>20 × ₹25</td>
+              <td>₹500</td>
+            </tr>
+            <tr>
+              <th colspan="2">Total Illustrative Cost</th>
+              <th>₹500</th>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>After Purchasing the Incubator</h3>
+      <div class="table-responsive">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Operating Expense</th>
+              <th>Calculation</th>
+              <th>Cost (₹)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Fertilized Eggs</td>
+              <td>25 × ₹5 (assumed value)</td>
+              <td>125</td>
+            </tr>
+            <tr>
+              <td>Electricity</td>
+              <td>22.68 Units × ₹10.11</td>
+              <td>229</td>
+            </tr>
+            <tr>
+              <td>Cleaning and Consumables</td>
+              <td>Assumed</td>
+              <td>30</td>
+            </tr>
+            <tr>
+              <th colspan="2">Total Operating Cost</th>
+              <th>₹384</th>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout-note">
+        <strong>Potential Saving per Batch:</strong>
+        ₹500 − ₹384 = <strong>₹116</strong>
+        <br>
+        This result is based on the stated assumptions. It is not
+        a guaranteed or experimentally measured saving.
+      </div>
+
+      <p class="table-hint">
+        The ₹25 chick value is a benchmark from the NABARD
+        Maharashtra 2025–26 large hatchery model, not a guaranteed
+        local retail price. The ₹5 egg value and cleaning expense
+        are illustrative assumptions.
+      </p>
+    </article>
+
+    <!-- ELECTRICITY CALCULATION -->
+    <div class="subsection-title-row">
+      <h3>9.7 Electricity Consumption Analysis</h3>
+    </div>
+
+    <article class="card">
+      <p>
+        An illustrative electricity calculation is made for a
+        21-day incubation cycle using a 12V 100W PTC heater and
+        a 5W fan.
+      </p>
+
+      <div class="table-responsive">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Equipment</th>
+              <th>Assumption</th>
+              <th>Energy Consumption</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>PTC Heater</td>
+              <td>100W, operating 40% of 504 hours</td>
+              <td>20.16 kWh</td>
+            </tr>
+            <tr>
+              <td>DC Fan</td>
+              <td>5W, continuous operation for 504 hours</td>
+              <td>2.52 kWh</td>
+            </tr>
+            <tr>
+              <th colspan="2">Total Estimated Consumption</th>
+              <th>22.68 Units</th>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>
+        Estimated Electricity Cost = 22.68 × ₹10.11
+        ≈ ₹229 per cycle.
+      </p>
+
+      <div class="callout-warning-soft">
+        The ₹10.11 rate is an illustrative LT-II commercial
+        variable-charge input (energy plus wheeling) for the
+        applicable Maharashtra tariff category. Electricity
+        duty, fuel adjustment, fixed charges and other bill
+        components may apply. Actual farmer bills may differ.
+        Humidity equipment consumption is not included.
+        Use an energy meter to measure the real consumption.
+      </div>
+    </article>
+
+    <!-- ROI -->
+    <div class="subsection-title-row">
+      <h3>9.8 Investment Recovery Analysis</h3>
+    </div>
+
+    <article class="card">
+      <h3>Illustrative Payback Period</h3>
+      <p>
+        Proposed Incubator Purchase Price = ₹4,999.
+        <br>
+        Assumed Saving per Batch = ₹116.
+      </p>
+      <p>
+        Payback Period = 4,999 ÷ 116
+        ≈ <strong>43.1 batches</strong>.
+      </p>
+      <div class="callout-note">
+        The investment recovery estimate assumes that the same
+        saving is achieved in every batch. Machine maintenance,
+        labour, depreciation, failed hatches and other costs
+        can increase the actual payback period.
+      </div>
+    </article>
+
+    <!-- EXPENSE REDUCTION -->
+    <div class="subsection-title-row">
+      <h3>9.9 Expenses That May Be Reduced</h3>
+    </div>
+
+    <article class="card">
+      <div class="table-responsive">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Expense</th>
+              <th>Potential Impact</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>External Hatching Service</td>
+              <td>May be reduced when eggs are hatched locally.</td>
+            </tr>
+            <tr>
+              <td>Egg Transportation</td>
+              <td>May be reduced.</td>
+            </tr>
+            <tr>
+              <td>Ready-Made Chick Purchase</td>
+              <td>May be reduced when suitable own eggs are hatched.</td>
+            </tr>
+            <tr>
+              <td>Repeated Temperature Monitoring</td>
+              <td>Reduced through digital monitoring.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Feed, vaccination, medicine, fertile egg costs,
+        electricity, brooding and manual egg-turning labour
+        remain necessary expenses.
+      </p>
+    </article>
+
+    <!-- BUSINESS MODEL -->
+    <div class="subsection-title-row">
+      <h3>9.10 Proposed Business Model</h3>
+    </div>
+
+    <div class="grid-3">
+      <article class="card">
+        <h3>Direct Product Sales</h3>
+        <p>
+          Sell the incubator directly to small-scale poultry
+          farmers at the proposed introductory price.
+        </p>
+      </article>
+
+      <article class="card">
+        <h3>Maintenance Services</h3>
+        <p>
+          Provide repair, sensor replacement, technical
+          support and maintenance services.
+        </p>
+      </article>
+
+      <article class="card">
+        <h3>Hatching Services</h3>
+        <p>
+          Offer local egg-hatching services after completing
+          repeated full-cycle performance testing.
+        </p>
+      </article>
+    </div>
+
+    <!-- FUTURE SCOPE -->
+    <div class="subsection-title-row">
+      <h3>9.11 Future Business Opportunities and Improvements</h3>
+    </div>
+
+    <article class="card">
+      <ul class="check-list">
+        <li>Automatic egg-turning mechanism.</li>
+        <li>Improved temperature and humidity data logging.</li>
+        <li>Power failure alert and backup supply.</li>
+        <li>Improved insulation and energy efficiency.</li>
+        <li>Better electrical safety and fault protection.</li>
+        <li>Expansion to higher-capacity incubator models.</li>
+        <li>Technical support and maintenance services.</li>
+      </ul>
+    </article>
+
+    <!-- CONCLUSION -->
+    <div class="subsection-title-row">
+      <h3>9.12 Economic Analysis Conclusion</h3>
+    </div>
+
+    <article class="card">
+      <p>
+        The Smart Egg Incubator has potential as an affordable
+        incubation solution for small-scale poultry farmers.
+        The preliminary financial model estimates a manufacturing
+        cost of ₹4,266 and a proposed selling price of ₹4,999,
+        resulting in an estimated gross profit of ₹733 per unit.
+      </p>
+      <p>
+        The product may reduce dependence on external hatcheries
+        and provide greater control over the incubation process.
+        Actual economic benefits will depend on fertile egg costs,
+        local chick prices, electricity consumption, hatchability
+        and regular machine operation.
+      </p>
+      <p>
+        Further testing and cost verification are necessary
+        before commercial production and sales.
+      </p>
+    </article>
+
+    <!-- REFERENCES -->
+    <div class="subsection-title-row">
+      <h3>9.13 References and Data Sources</h3>
+    </div>
+
+    <article class="card">
+      <ol class="check-list">
+        <li>
+          <strong>NKSP Enterprises:</strong>
+          24 Eggs Incubator product listing and market price.
+          <br>
+          <a href="https://www.ndealincubator.com/egg-incubators.html"
+             target="_blank" rel="noopener noreferrer">
+            View Product Listing
+          </a>
+        </li>
+        <li>
+          <strong>NABARD, Maharashtra Regional Office:</strong>
+          Unit Cost Handbook 2025–26, poultry hatchery
+          techno-economic parameters (including hatching
+          percentage, hatching expense and chick sale price).
+          <br>
+          <a href="https://www.nabard.org/auth/writereaddata/tender/pub_2105250400341558.pdf"
+             target="_blank" rel="noopener noreferrer">
+            View NABARD Unit Cost PDF
+          </a>
+        </li>
+        <li>
+          <strong>Tamil Nadu Agricultural University:</strong>
+          Poultry hatching conditions, incubation period,
+          humidity and egg-turning guidance.
+          <br>
+          <a href="https://agritech.tnau.ac.in/animal_husbandry/ani_chik_laying.html"
+             target="_blank" rel="noopener noreferrer">
+            View Poultry Hatching Guidelines
+          </a>
+        </li>
+        <li>
+          <strong>MSEDCL / MERC:</strong>
+          Maharashtra electricity tariff documents for
+          FY 2026–27.
+          <br>
+          <a href="https://www.mahadiscom.in/en/consumer/tariff-details/"
+             target="_blank" rel="noopener noreferrer">
+            View Official Tariff Documents
+          </a>
+        </li>
+      </ol>
+
+      <div class="callout-note">
+        Component costs and other manufacturing expenses are
+        preliminary team estimates. They should be replaced
+        by actual purchase invoices and supplier quotations
+        before final commercial feasibility assessment.
+      </div>
+    </article>
+
+  </div>
+</section>
+
     <!-- =========================
-         9. DOCUMENTATION & RESOURCES
+         10. DOCUMENTATION & RESOURCES
          ========================= -->
     <section id="documentation-resources" class="section section-tinted">
       <div class="container">
